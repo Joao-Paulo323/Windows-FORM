@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ie8Wz7t5xn4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Aluno_Tarde\\Downloads\\ControleChamados_MySQL (1)\\ControleChamados\\ControleChamados.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Aluno_Tarde\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Aluno_Tarde\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Aluno_Tarde\\.nuget\\packages\\mysqlconnector\\2.4.0\\mysqlconnector.2.4.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "O pacote 'MySqlConnector' 2.4.0 tem uma moderado vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-473q-m89c-ghf8",
+      "projectPath": "C:\\Users\\Aluno_Tarde\\Downloads\\ControleChamados_MySQL (1)\\ControleChamados\\ControleChamados.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Aluno_Tarde\\Downloads\\ControleChamados_MySQL (1)\\ControleChamados\\ControleChamados.csproj",
+      "libraryId": "MySqlConnector",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}

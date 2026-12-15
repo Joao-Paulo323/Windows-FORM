@@ -1,0 +1,22 @@
+CONTROLE DE CHAMADOS - MYSQL
+
+COMO ABRIR
+1. Extraia o ZIP.
+2. Abra ControleChamados.sln (ou ControleChamados/ControleChamados.csproj) no Visual Studio 2022 atualizado.
+3. Aguarde a restauração dos pacotes NuGet. É necessário acesso à internet para baixar MySqlConnector.
+4. No MySQL Workbench/phpMyAdmin, execute banco_de_dados.sql.
+5. Abra Dados/BancoDados.cs e ajuste Server, Port, User ID e Password para o seu MySQL.
+6. Compile e execute com F5.
+
+FUNCIONALIDADES
+- Cadastro de usuário com senha protegida por PBKDF2.
+- Login por e-mail e senha.
+- Abertura de chamados vinculados ao usuário conectado.
+- Consulta de chamados, filtro por status, resumo de totais e opção de concluir chamado.
+- Dados persistidos no MySQL.
+
+IMPORTANTE
+- O projeto usa MySQL (MySqlConnector), não SQLite.
+- O usuário root sem senha é apenas uma configuração comum de instalação local; ajuste conforme seu ambiente.
+- Requer .NET 8 SDK e Windows para Windows Forms.
+- Este ambiente não possui .NET SDK/Windows Forms, portanto não foi possível executar a compilação aqui. A solução e os arquivos foram revisados estruturalmente, mas devem ser compilados no Visual Studio.
